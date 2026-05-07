@@ -1,0 +1,10 @@
+data_path: data/raw/wiki-Vote.txt
+train_ratio: 0.8
+neg_ratio: 10
+k_values: [10]
+seeds: [42, 43, 44]
+algorithms: ["common_neighbors", "jaccard", "adamic_adar", "personalized_pagerank"]
+ppr:
+  alpha: 0.85
+  max_iter: 100
+  tol: 1.0e-6
